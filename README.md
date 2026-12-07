@@ -25,6 +25,16 @@
 - 🎯 Designed and maintained the backend and infrastructure of an enterprise application that achieved **DDMRP** (Demand Driven MRP) certification — a standard with little tolerance for sloppy data flow
 - 🏭 Software maintainer of the company's **WMS** (Warehouse Management System) — a system that never gets a "closed for maintenance" sign, so it has to just work
 
+### 🎓 Certifications
+
+<p align="left">
+  <a href="https://learn.microsoft.com/credentials/certifications/azure-ai-fundamentals/">
+    <img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  </a>
+</p>
+
+- **Microsoft Certified: Azure AI Fundamentals** (AI-900) — issued Aug 2026 · Credential ID `60E3A56641D89A1B`
+
 ### 🧪 Currently exploring
 
 - 🤖 AI-assisted development — treating AI tools as a force multiplier for delivery and workflow, not a shortcut around understanding the problem
