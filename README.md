@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5C2D91,100:239120&height=200&section=header&text=Manuel%20Enzo&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Microsoft%20Ecosystem&descAlignY=55&descSize=18&descColor=ffffff" />
+<a href="https://learn.microsoft.com/api/credentials/share/it-it/ManuelEnzo-1532/60E3A56641D89A1B?sharingId"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5C2D91,100:239120&height=200&section=header&text=Manuel%20Enzo&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Microsoft%20Ecosystem%20%C2%B7%20Microsoft%20Certified%3A%20Azure%20AI%20Fundamentals&descAlignY=55&descSize=16&descColor=ffffff" /></a>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5C2D91&center=true&vCenter=true&width=650&lines=Building+scalable+.NET+backends;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Blazor+%C2%B7+SQL+Server;AI-assisted+development+%2B+automation+%2B+IoT" alt="Typing SVG" />
@@ -28,12 +28,12 @@
 ### 🎓 Certifications
 
 <p align="left">
-  <a href="https://learn.microsoft.com/credentials/certifications/azure-ai-fundamentals/">
+  <a href="https://learn.microsoft.com/api/credentials/share/it-it/ManuelEnzo-1532/60E3A56641D89A1B?sharingId">
     <img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   </a>
 </p>
 
-- **Microsoft Certified: Azure AI Fundamentals** (AI-900) — issued Aug 2026 · Credential ID `60E3A56641D89A1B`
+- **Microsoft Certified: Azure AI Fundamentals** (AI-900) — issued Aug 2026 · Credential ID `60E3A56641D89A1B` · [Verify credential](https://learn.microsoft.com/api/credentials/share/it-it/ManuelEnzo-1532/60E3A56641D89A1B?sharingId)
 
 ### 🧪 Currently exploring
 
